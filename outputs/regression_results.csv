@@ -1,0 +1,4 @@
+Feature,Direction,r,p_value,Significance,Slope_per_yr
+Image Density,Decreasing,-0.259,0.3328,n.s.,-0.011337
+Colour Diversity,Increasing,0.641,0.0074,**,0.085323
+Colour Saturation,Increasing,0.429,0.0973,n.s.,1.161873
